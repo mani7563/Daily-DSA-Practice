@@ -10,7 +10,7 @@
  * Space Complexity: O(1)
  */
 
-class Solution {
+class MajorityElement {
 
     public int majorityElement(int[] nums) {
 
