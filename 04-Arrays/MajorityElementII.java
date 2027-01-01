@@ -1,5 +1,21 @@
 /**
  * Problem: 229. Majority Element II
+ * Given an integer array nums of size n. Return all elements which 
+ * appear more than n/3 times in the array. 
+ * The output can be returned in any order.
+
+ * Example 1:
+ * Input: nums = [1, 2, 1, 1, 3, 2]
+ * Output: [1]
+ * Explanation:
+ * Here, n / 3 = 6 / 3 = 2.
+ * Therefore the elements appearing 3 or more times is : [1]
+
+ * Constraints:
+ * n == nums.length.
+ * 2 <= n <= 10 pow 5
+ * -10 pow 4 <= nums[i] <= 10 pow 4
+ 
  * Platform: LeetCode
  * Difficulty: Medium
  * Topic: Arrays
